@@ -1,0 +1,14 @@
+<?php
+/**
+ * Copy this file to data/config.local.php and fill in a real password hash.
+ *
+ * Generate a hash with:
+ *   php -r "echo password_hash('your-password-here', PASSWORD_DEFAULT), PHP_EOL;"
+ *
+ * data/config.local.php is gitignored and denied by data/.htaccess — never
+ * put the plaintext password here, only the hash.
+ */
+
+return [
+    'app_password_hash' => '$2y$10$replace-this-with-a-real-hash',
+];

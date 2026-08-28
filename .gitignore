@@ -1,0 +1,8 @@
+# Runtime secrets and encrypted state — never committed.
+app/data/*
+!app/data/.gitignore
+!app/data/.htaccess
+
+# OS / editor cruft
+.DS_Store
+*.swp
